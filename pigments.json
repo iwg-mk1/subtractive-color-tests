@@ -95,6 +95,14 @@
     {
       "name":"Alizarin Crimson (Winsor & Newton)",
       "hex":"#ac1f25"
+    },
+    {
+      "name":"Cadmium Red (Winsor & Newton)",
+      "hex":"#a71e2f"
+    },
+    {
+      "name":"Burnt Umber (Winsor & Newton)",
+      "hex":"#633c16"
     }
 
   ]
