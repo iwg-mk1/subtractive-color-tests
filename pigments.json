@@ -17,32 +17,26 @@
       "name": "Manganese Blue (Winsor & Newton)",
       "hex": "#2698D6"
     },
-
     {
       "name": "Venetian Red (Winsor & Newton)",
       "hex": "#901D1C"
     },
-
     {
       "name": "Cinnabar Green (Winsor & Newton)",
       "hex": "#008D62"
     },
-
     {
       "name": "Phthalo Green (Winsor & Newton)",
       "hex": "#2A7F4D"
     },
-
     {
       "name": "Brown Madder (Winsor & Newton)",
       "hex": "#973623"
     },
-
     {
       "name": "Sap Green (Winsor & Newton)",
       "hex": "#1B6533"
     },
-
     {
       "name": "Warm White (Winsor & Newton)",
       "hex": "#F7F6E9"
@@ -127,6 +121,5 @@
       "name":"Burnt Umber (Winsor & Newton)",
       "hex":"#633c16"
     }
-
   ]
 }
