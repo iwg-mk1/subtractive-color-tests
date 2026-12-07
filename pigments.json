@@ -1,28 +1,51 @@
 {
   "pigments": [
     {
-      "name": "Pyrrole Red",
-      "hex": "#E85D3F"
+      "name": "French Ultramarine (Winsor & Newton)",
+      "hex": "#194B96"
     },
     {
-      "name": "Hansa Yellow",
-      "hex": "#E7C84A"
+      "name": "Titanium White (Winsor & Newton)",
+      "hex": "#FFFFFF"
     },
     {
-      "name": "Phthalo Green",
-      "hex": "#4A8B72"
+      "name": "Viridian Hue (Winsor & Newton)",
+      "hex": "#209B5F"
     },
+
     {
-      "name": "Ultramarine Blue",
-      "hex": "#415D9B"
+      "name": "Manganese Blue (Winsor & Newton)",
+      "hex": "#2698D6"
     },
+
     {
-      "name": "Titanium White",
-      "hex": "#F5F2E8"
+      "name": "Venetian Red (Winsor & Newton)",
+      "hex": "#901D1C"
     },
+
     {
-      "name": "Carbon Black",
-      "hex": "#222222"
+      "name": "Cinnabar Green (Winsor & Newton)",
+      "hex": "#008D62"
+    },
+
+    {
+      "name": "Phthalo Green (Winsor & Newton)",
+      "hex": "#2A7F4D"
+    },
+
+    {
+      "name": "Brown Madder (Winsor & Newton)",
+      "hex": "#973623"
+    },
+
+    {
+      "name": "Sap Green (Winsor & Newton)",
+      "hex": "#1B6533"
+    },
+
+    {
+      "name": "Warm White (Winsor & Newton)",
+      "hex": "#F7F6E9"
     },
     {
       "name": "Lamp Black (Winsor & Newton)",
@@ -34,15 +57,15 @@
     },
     {
       "name":"Ivory Black (Winsor & Newton)",
-      "hex":"#0b0b0a"
+      "hex":"#0a0b08"
     },
     {
       "name":"Mars Black (Winsor & Newton)",
-      "hex":"#0b0b0a"
+      "hex":"#151314"
     },
     {
       "name":"Charcoal Grey (Winsor & Newton)",
-      "hex":"#0b0b0a"
+      "hex":"#151920"
     },
     {
       "name":"Indigo (Winsor & Newton)",

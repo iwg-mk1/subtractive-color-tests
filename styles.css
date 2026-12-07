@@ -1,62 +1,36 @@
+@font-face {
+    font-family: "Terminal Grotesque";
+    src: url("./fonts/terminal-grotesque.grotesque-regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 :root {
     color-scheme: dark;
-    /* --font-sans: system-ui, sans-serif;
-    --font-mono: ui-monospace, monospace;
-    --color-background: #f4f4e1;
-    --color-panel: #f4f4e1;
-    --color-input: #f4f4e1;
-    --color-border: #111;
-    --color-muted: #111;
-    --color-accent: #6a71f3;
-    --color-text: #111;
-    --color-text-secondary: #111;
-    --color-text-subtle: #111;
-    --color-footer: #111;
-    --color-swatch-border: #111;
-    --color-hover: #f4f4e1;
-    --color-canvas-start: #f4f4e1;
-    --color-canvas-end: #f4f4e1;
-    --color-overlay: #f4f4e1; */
 
-    --fg: #212121;
-    --bg: #ebebeb;
+    --bg: #212121;
+    --fg: #ebebeb;
+    --color-border: #646464;
+    --color-accent: #8effe5;
+    /* --fg: #e0dbdb;
+    --bg: #272727; */
 
-
-    --font-sans: system-ui, sans-serif;
-    --font-mono: ui-monospace, monospace;
-    --color-background: var(--fg);
-    --color-panel: var(--fg);
-    --color-input: var(--fg);
-    --color-border: var(--bg);
-    --color-muted: var(--bg);
-    --color-accent: #6a71f3;
-    --color-text: var(--bg);
-    --color-text-secondary: var(--bg);
-    --color-text-subtle: var(--bg);
-    --color-footer: var(--bg);
-    --color-swatch-border: var(--bg);
-    --color-hover: var(--fg);
-    --color-canvas-start: var(--fg);
-    --color-canvas-end: var(--fg);
-    --color-overlay: var(--fg);
-/* 
-    --font-sans: system-ui, sans-serif;
-    --font-mono: ui-monospace, monospace;
-    --color-background: #111214;
-    --color-panel: #191a1d;
-    --color-input: #111214;
-    --color-border: #34363a;
-    --color-muted: #ffffff;
-    --color-accent: #6a71f3;
-    --color-text: #f2f1ed;
-    --color-text-secondary: #ffffff;
-    --color-text-subtle: #ffffff;
-    --color-footer: #ffffff;
-    --color-swatch-border: #ffffff44;
-    --color-hover: #292b2e;
-    --color-canvas-start: #222428;
-    --color-canvas-end: #17181a;
-    --color-overlay: #111d; */
+    --font-sans: "Terminal Grotesque", system-ui, sans-serif;
+    --font-mono: "Terminal Grotesque", ui-monospace, monospace;
+    --color-background: var(--bg);
+    --color-panel: var(--bg);
+    --color-input: var(--bg);
+    --color-muted: var(--fg);
+    --color-text: var(--fg);
+    --color-text-secondary: var(--fg);
+    --color-text-subtle: var(--fg);
+    --color-footer: var(--fg);
+    --color-swatch-border: var(--color-border);
+    --color-hover: var(--bg);
+    --color-canvas-start: var(--bg);
+    --color-canvas-end: var(--bg);
+    --color-overlay: var(--bg);
 }
 
 * {
@@ -67,7 +41,7 @@ body {
     margin: 0;
     background: var(--color-background);
     color: var(--color-text);
-    font: 14px/1.5 var(--font-sans)
+    font: 14px/1.5 var(--font-sans);
 }
 
 .app {
@@ -79,15 +53,38 @@ body {
 .top {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     color: var(--color-muted);
     font: 11px var(--font-mono);
     letter-spacing: .1em;
-    text-transform: uppercase
+    text-transform: uppercase;
+    padding: 0 0 8px 0;
 }
 
 .brand {
     color: var(--color-text);
     font-weight: 700
+}
+
+.theme-toggle {
+    padding: 8px 12px;
+    border: 1px solid var(--color-border);
+    background: var(--color-panel);
+    color: var(--color-text);
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    cursor: pointer
+}
+
+.theme-toggle:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent)
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px
 }
 
 .intro {
@@ -99,7 +96,7 @@ body {
 
 .tag {
     color: var(--color-accent);
-    font-size: 10px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: .16em
 }
@@ -137,12 +134,46 @@ body {
 }
 
 .label {
-    font-size: 16px;
+    font-size: 20px;
     color: var(--color-muted);
     /* letter-spacing: .13em; */
     font-weight: bold;
     text-transform: capitalize;
     margin-bottom: 8px
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px
+}
+
+.shuffle {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    margin-bottom: 8px;
+    border: 0px;
+    background: var(--color-panel);
+    color: var(--color-text);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer
+}
+
+.shuffle:hover:not(:disabled) {
+    border-color: var(--color-accent)
+}
+
+.shuffle:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px
+}
+
+.shuffle:disabled {
+    cursor: wait;
+    opacity: .5
 }
 
 .rows {
@@ -153,15 +184,15 @@ body {
 
 .row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 26px 76px 20px;
+    grid-template-columns: minmax(0, 1fr) 36px 76px 20px;
     gap: 6px;
     align-items: center;
     min-width: 0;
 }
 
 .swatch {
-    width: 26px;
-    height: 26px;
+    width: 36px;
+    height: 36px;
     /* border-radius: 4px; */
     border: 1px solid var(--color-swatch-border)
 }
@@ -176,7 +207,7 @@ input[type=number],
     /* border-radius: 4px; */
     height: 36px;
     padding: 0 9px;
-    font: 12px var(--font-mono);
+    font: 14px var(--font-mono);
     outline: none
 }
 
@@ -190,7 +221,7 @@ input[type=number],
     grid-column: 1;
     min-width: 0;
     width: 100%;
-    font-size: 10px
+    font-size: 14px;
 }
 
 .pigment-results {
@@ -236,7 +267,6 @@ input[type=number],
 .pigment-no-results {
     padding: 8px 9px;
     color: var(--color-muted);
-    font-size: 10px
 }
 
 .row .remove {
@@ -261,7 +291,8 @@ input[type=number],
     border: 1px dashed var(--color-text-subtle);
     color: var(--color-text-secondary);
     /* border-radius: 4px; */
-    cursor: pointer
+    cursor: pointer;
+    font: 16px var(--font-sans)
 }
 
 .rule {
@@ -309,11 +340,12 @@ input[type=number],
     /* border-radius: 4px; */
     background: var(--color-accent);
     font-weight: 800;
-    cursor: pointer
+    cursor: pointer;
+    color: var(--color-background);
 }
 
 .status {
-    font-size: 10px;
+    font-size: 14px;
     color: var(--color-muted);
     text-align: left;
     min-height: 16px;
@@ -324,6 +356,7 @@ input[type=number],
 .viewer {
     overflow: hidden;
     min-height: 590px;
+    max-height: 1000px;
     display: flex;
     flex-direction: column
 }
@@ -340,19 +373,12 @@ input[type=number],
     letter-spacing: .1em
 }
 
-.vhead span {
-    color: var(--color-muted);
-    text-transform: none;
-    letter-spacing: 0
-}
-
 .tools {
     display: flex;
     gap: 14px;
     align-items: center
 }
 
-.tools label,
 .tools button {
     font: 11px var(--font-sans);
     color: var(--color-muted)
@@ -361,7 +387,7 @@ input[type=number],
 .tools button {
     border: 0;
     background: none;
-    cursor: pointer
+    cursor: pointer;
 }
 
 .canvas {
@@ -406,7 +432,7 @@ canvas {
 
 .metrics {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     border-top: 1px solid var(--color-border)
 }
 
@@ -422,7 +448,7 @@ canvas {
 .metric small {
     display: block;
     color: var(--color-muted);
-    font-size: 9px;
+    font-size: 12px;
     text-transform: uppercase;
     letter-spacing: .1em
 }
@@ -491,14 +517,14 @@ canvas {
 }
 
 input.swatch {
-    flex: 0 0 26px;
-    padding: 2px;
+    flex: 0 0 36px;
+    padding: 0px;
     background: transparent;
     cursor: pointer
 }
 
 input.swatch::-webkit-color-swatch-wrapper {
-    padding: 0
+    padding: 0px
 }
 
 input.swatch::-webkit-color-swatch,
@@ -537,7 +563,8 @@ input.swatch::-moz-color-swatch {
     /* border-radius: 4px; */
     background: var(--color-input);
     color: var(--color-text);
-    cursor: pointer
+    cursor: pointer;
+    font:100 11px var(--font-sans)
 }
 
 .remap-controls a {
@@ -546,7 +573,7 @@ input.swatch::-moz-color-swatch {
     background: var(--color-accent);
     color: var(--color-background);
     text-decoration: none;
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 700;
     white-space: nowrap
 }
@@ -561,7 +588,7 @@ input.swatch::-moz-color-swatch {
 .remap-hint {
     grid-column: 1/-1;
     color: var(--color-muted);
-    font-size: 10px
+    font-size: 12px
 }
 
 .remap-previews {
